@@ -30,22 +30,28 @@ We aim to build an Android application that assists users in finding a restauran
 It can be exceptionally difficult to decide on a place to eat especially if one does not have a specific craving at the time, and Yelp only provides filters so it cannot choose a restaurant for you. 
 
 ## Approach and technologies: 
-* Heroku   
-To deploy.
-* Android SDK   
-To create the app. 
-* Java   
-To code the app
-* Yelp Fusion   
-Help get our API, we will use it for restaurants and their menu. 
-* Zomato API   
-Also helping us get food API. 
-* Firebase   
-For Google API and Facebook API. 
-* Google API   
-So you can login.  
-* Facebook API   
-So you can login.  
+We will be building an Android app with node.js serving data from a Heroku hosted web server, and MongoDB handling the database.  
+* Android SDK:<br>
+For building the Android application.
+* Java:<br>
+For use with the Android SDK to program the logic of the on the client.
+* Yelp Fusion:<br>
+to Help us get restaurant and menu data.
+* Zomato API:<br>
+Also helping us get restaurant and menu data.
+* Firebase Authorization:<br>
+For handling OAuth with facebook and google.
+* Google API:<br>
+For login and contacts.
+* Facebook API:<br>
+For login and contacts.
+* Heroku:<br>
+Used for hosting the backend of the app.
+* Circleci:<br>
+Used for continuous integration and testing.
+* MongoDB:<br>
+Database used to store data on the server side.
+  
 
 ![system_overview](http://i1067.photobucket.com/albums/u437/Cryce/System_Overview_zpsslhs4bnd.jpg)
 
