@@ -51,16 +51,15 @@ So you can login.
 
 
 ## Dependencies and Risks: 
-The project is heavily reliant on getting data about restaurant menus specifically images of dishes   
+We have not used the Yelp Fusion API nor have we used the Zomato API before. There might be trouble in using them for the first time. Our app also relies on Heroku so we have to make sure that there's no problems there.
 
 ## Milestones
 
 ### Milestone 1:   
-Be able to have the user login through Facebook and display images of food. 
+We should be able to allow users to login to the app through Facebook and they should be able to receive initial images of food.
 
 ### Milestone 2:   
-Have the swipe left and right functions done.   
-Showing the new list of restaurants based on their image choice/distance, displaying direction in-app, choose filters and create a group of friends. 
+The user should be able to swipe left and right on restaurants at this point. The list of restaurant that shows after selecting an initial image should appear based on their distance and image choice. The Google Maps Direction API should be done as well. The user should be able to filter their results and create a group of friends too.
 
 ### Milestone 3:   
-Create a results of restaurants based on the choices of the entire group, create a history that the user can go through.
+The user and their friends should be able to get a list of restaurants based on all their choices. The user history should be completed and the user should be able to choose a previously visited restaurant from there.
