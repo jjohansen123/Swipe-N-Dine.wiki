@@ -44,7 +44,7 @@ So you can login.
 So you can login.  
 
 
-##Dependencies and Risks: 
+## Dependencies and Risks: 
 The project is heavily reliant on getting data about restaurant menus specifically images of dishes   
 
 ## Milestones
