@@ -16,8 +16,12 @@
 **David Jia, System Engineer**
 * Email: djia@csumb.edu  
 * Github: https://github.com/David-Jia  
-* Slack: @djia  
+* Slack: @djia   
 
+**Morgan Johnsen, Software Architect**
+* Email: 
+* Github: 
+* Slack: @mojohnsen
 
 ## Deliverables: 
 We aim to build an Android application that assists users in finding a restaurant to eat at by providing an interface similar to tinder. The app will show the user pictures of food then supply matches based on the dishes that the user approved of. Essentially we hope to provide a tinder for that matches people with restaurants instead of other people.
