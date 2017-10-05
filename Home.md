@@ -49,8 +49,12 @@ The project is heavily reliant on getting data about restaurant menus specifical
 
 ## Milestones
 
-### Milestone 1:
+### Milestone 1:   
+Be able to have the user login through Facebook and display images of food. 
 
-### Milestone 2:
+### Milestone 2:   
+Have the swipe left and right functions done.   
+Showing the new list of restaurants based on their image choice/distance, displaying direction in-app, choose filters and create a group of friends. 
 
-### Milestone 3:
+### Milestone 3:   
+Create a results of restaurants based on the choices of the entire group, create a history that the user can go through.
