@@ -1,5 +1,5 @@
 ## User Story #1) As a user, I should be able to log in with Facebook, so that I can access the rest of the app.
-#### ..* When the app first launches I should see a button for logging in with Facebook.
+#### + When the app first launches I should see a button for logging in with Facebook.
 #### + The button takes me to a page that asks if I would like to let Swipe-N-Dine access my Facebook data.
 #### + The next time I open the app I should not be prompted to log in again.
 #### + My Facebook profile picture should appear in my profile within the app.
