@@ -18,7 +18,7 @@ Shows what happens when you swipe right on a photo.
 
 ### 4. Sequence Diagram 
 The main swiping activity with response from user and restaurant. And then send the response to the group. 
-<picture mainSwipe>
+![](https://www.dropbox.com/s/vqdnn7o7rgy36nk/loginUseCase.png?dl=0&m=)
 
 How heroku system works
 <picture herokuSequence>
