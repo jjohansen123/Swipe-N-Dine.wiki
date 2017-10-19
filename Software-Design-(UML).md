@@ -10,14 +10,14 @@ Heroku system use case diagram.
 > _By Morgan Johnson_
 
 Group use case diagram. 
-<picture groupUseCase>
+[Group Use Case](https://drive.google.com/file/d/0B6IRbAmt_BQ1TkJOLXliYjQxNjg/view?usp=sharing)
 
 > _By David Jia_
 
 
 ### 2. Overall Activity Diagram
-Shows what happens when you swipe right on a photo. 
-<picture overallActivity>
+Shows Overall Activity and Flow 
+[Overall Activity](https://drive.google.com/file/d/0B6IRbAmt_BQ1aXExMTRkODlSbHM/view?usp=sharing)
 
 > _By David Jia_
 
