@@ -17,7 +17,7 @@
 
 **View group**
 
-**View restaurant **
+**View restaurant**
 
 **Google Maps GPS page**
 
