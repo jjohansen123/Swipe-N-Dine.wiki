@@ -3,7 +3,7 @@ Login use case diagram.
 [Login Use Case](https://www.dropbox.com/s/vqdnn7o7rgy36nk/loginUseCase.png?dl=0)
 
 Heroku system use case diagram.
-![Heroku Use Case](https://drive.google.com/file/d/0B_Sh7OX46RKfUXNUamFOYVJVUjA/view?usp=sharing)
+[Heroku Use Case](https://drive.google.com/file/d/0B_Sh7OX46RKfUXNUamFOYVJVUjA/view?usp=sharing)
 By Morgan Johnson
 
 Group use case diagram. 
