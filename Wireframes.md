@@ -48,5 +48,5 @@
 > _Coleman Johnston_
 
 **About page**
-[About Page](link)
+[About Page](https://drive.google.com/file/d/0B6IRbAmt_BQ1bU1nVmwzMlRTNGc/view?usp=sharing)
 > _Coleman Johnston_
