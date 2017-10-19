@@ -2,26 +2,44 @@
 Login use case diagram.
 [Login Use Case](https://www.dropbox.com/s/vqdnn7o7rgy36nk/loginUseCase.png?dl=0)
 
+> _By Coleman Johnston_
+
 Heroku system use case diagram.
 [Heroku Use Case](https://drive.google.com/file/d/0B_Sh7OX46RKfUXNUamFOYVJVUjA/view?usp=sharing)
-By Morgan Johnson
+
+> _By Morgan Johnson_
 
 Group use case diagram. 
 <picture groupUseCase>
+
+> _By David Jia_
+
 
 ### 2. Overall Activity Diagram
 Shows what happens when you swipe right on a photo. 
 <picture overallActivity>
 
+> _By David Jia_
+
+
 ### 3. Class Diagram
 <userClass>
+
+> _By Joakim Johansen_
+
 <networkController>
+
+> _By Coleman Johnston_
+
 
 ### 4. Sequence Diagram 
 The main swiping activity with response from user and restaurant. And then send the response to the group. 
 ![](https://photos-3.dropbox.com/t/2/AABBoRSijZBf8JjY8JVDL0todkmjcXyPl2cvb0trQHIZmQ/12/710075735/png/32x32/1/_/1/2/loginUseCase.png/EPb0wO0FGAMgBygH/EZ7G8jB_hOmr_NSmRi71Hw-4NKNW0tWuHmGxGfNZuj8?size=1600x1200&size_mode=3)
 
+> _By Joakim Johansen_
+
 How heroku system works
 [Heroku Sequence Diagram](https://drive.google.com/file/d/0B_Sh7OX46RKfaDJVWGFQVk9HVjQ/view?usp=sharing)
-By Morgan Johnson
+
+> _By Morgan Johnson_
 
