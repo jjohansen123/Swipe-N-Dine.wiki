@@ -23,12 +23,12 @@ Shows Overall Activity and Flow
 
 
 ### 3. Class Diagram
-<userClass>
-
+Shows User Class Diagram
+[User Class Diagram](https://drive.google.com/file/d/0B6IRbAmt_BQ1b3ltVFREX2JvM2c/view?usp=sharing)
 > _By Joakim Johansen_
 
-<networkController>
-
+Show Network Controller Class Diagram
+[Network Controller Diagram](https://drive.google.com/file/d/0B6IRbAmt_BQ1LTVTQUlkV29mTU0/view?usp=sharing)
 > _By Coleman Johnston_
 
 
