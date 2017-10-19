@@ -34,7 +34,7 @@ Shows Overall Activity and Flow
 
 ### 4. Sequence Diagram 
 The main swiping activity with response from user and restaurant. And then send the response to the group. 
-![](https://photos-3.dropbox.com/t/2/AABBoRSijZBf8JjY8JVDL0todkmjcXyPl2cvb0trQHIZmQ/12/710075735/png/32x32/1/_/1/2/loginUseCase.png/EPb0wO0FGAMgBygH/EZ7G8jB_hOmr_NSmRi71Hw-4NKNW0tWuHmGxGfNZuj8?size=1600x1200&size_mode=3)
+[Main Swiping Activity Diagram](https://photos-3.dropbox.com/t/2/AABBoRSijZBf8JjY8JVDL0todkmjcXyPl2cvb0trQHIZmQ/12/710075735/png/32x32/1/_/1/2/loginUseCase.png/EPb0wO0FGAMgBygH/EZ7G8jB_hOmr_NSmRi71Hw-4NKNW0tWuHmGxGfNZuj8?size=1600x1200&size_mode=3)
 
 > _By Joakim Johansen_
 
