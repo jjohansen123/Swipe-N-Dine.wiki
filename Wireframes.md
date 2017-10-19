@@ -1,24 +1,24 @@
 # Wireframes
-**** Login
+**Login**
 
-**** Make account
+**Make account**
 
-**** Main page
+**Main page**
 
-**** Settings app/search
+**Settings app/search**
 
-**** History Search
+**History Search**
 
-**** View results
+**View results**
 
-**** Manage group
+**Manage group**
 
-**** Invite to group
+**Invite to group**
 
-**** View group
+**View group**
 
-**** View restaurant 
+**View restaurant **
 
-**** Google Maps GPS page
+**Google Maps GPS page**
 
-**** About page
+**About page**
