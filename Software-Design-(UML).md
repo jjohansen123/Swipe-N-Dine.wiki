@@ -22,5 +22,6 @@ The main swiping activity with response from user and restaurant. And then send 
 ![](https://photos-3.dropbox.com/t/2/AABBoRSijZBf8JjY8JVDL0todkmjcXyPl2cvb0trQHIZmQ/12/710075735/png/32x32/1/_/1/2/loginUseCase.png/EPb0wO0FGAMgBygH/EZ7G8jB_hOmr_NSmRi71Hw-4NKNW0tWuHmGxGfNZuj8?size=1600x1200&size_mode=3)
 
 How heroku system works
-<picture herokuSequence>
+[Heroku Sequence Diagram](https://drive.google.com/file/d/0B_Sh7OX46RKfaDJVWGFQVk9HVjQ/view?usp=sharing)
+By Morgan Johnson
 
