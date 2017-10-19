@@ -1,26 +1,26 @@
 # Wireframes
 **Login**
-[Login](link)
+[Login](https://drive.google.com/file/d/0B6IRbAmt_BQ1YXV5MzVzSFVwNDA/view?usp=sharing)
 > _David Jia_
 
 **Make account**
-[Make account](link)
+[Make account](https://drive.google.com/file/d/0B6IRbAmt_BQ1bzFnR2xGMTdGMnc/view?usp=sharing)
 > _David Jia_
 
 **Main page**
-[Main page](link)
+[Main page](https://drive.google.com/file/d/0B6IRbAmt_BQ1NVRYalBxemJYUzQ/view?usp=sharing)
 > _David Jia_
 
 **Settings app/search**
-[Settings app/search](link)
+[Settings app/search](https://drive.google.com/file/d/0B6IRbAmt_BQ1eTFHbVJEcU9rM2c/view?usp=sharing)
 > _Joakim Johansen_
 
 **History Search**
-[History Search](link)
+[History Search](https://drive.google.com/file/d/0B6IRbAmt_BQ1NEtxSHNXU2ZBdjg/view?usp=sharing)
 > _Joakim Johansen_
 
 **View results**
-[View restaurant](link)
+[View restaurant](https://drive.google.com/file/d/0B6IRbAmt_BQ1Z0ttM0J1M3VwUTA/view?usp=sharing)
 > _Joakim Johansen_
 
 **Manage group**
@@ -40,11 +40,11 @@
 > _Morgan Johnson_
 
 **View restaurant**
-[View restaurant](link)
+[View restaurant](https://drive.google.com/file/d/0B6IRbAmt_BQ1Z0dkWURoVDZCcmc/view?usp=sharing)
 > _Coleman Johnston_
 
 **Google Maps GPS page**
-[Google Maps GPS page](link)
+[Google Maps GPS page](https://drive.google.com/file/d/0B6IRbAmt_BQ1eFJmTklmVFNseUU/view?usp=sharing)
 > _Coleman Johnston_
 
 **About page**
