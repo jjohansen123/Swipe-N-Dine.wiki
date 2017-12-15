@@ -43,7 +43,7 @@ For handling OAuth with facebook and database.
 * Facebook API:<br>
 For login and contacts.
 * CircleCI:<br>
-Used for continuous integration and testing. [CircleCi](https://circleci.com/gh/jjohansen123/Swipe-N-Dine)
+Used for continuous integration and testing. [CircleCI](https://circleci.com/gh/jjohansen123/Swipe-N-Dine)
 
 
 
