@@ -45,17 +45,15 @@ For login and contacts.
 * CircleCI:<br>
 Used for continuous integration and testing. [CircleCi](https://circleci.com/gh/jjohansen123/Swipe-N-Dine)
 
-  
-![system_overview](http://i1067.photobucket.com/albums/u437/Cryce/System_Overview_zpsslhs4bnd.jpg)
 
 
 ## Dependencies and Risks: 
 We have not used the Yelp Fusion API nor have we used the Zomato API before. There might be trouble in using them for the first time. 
 
 ## Problems 
-Zomato API - had to have user. 
+Zomato API - had to have company. 
 
-We also had some problems with unit testing, since we wrote the code before we tested. A lot of our code is built in big chunks instead of small functions and therefore harder to unit test.
+We also had some problems with unit testing, since we wrote the code before we tested. A lot of our code is built in big chunks instead of small functions and therefore harder to unit test. A lot of our code is using API calls and updating UI, making it more difficult to unit test.
  
 We did run into problems regarding Zomato API with signing up. So we decided to only use Yelp Fusion. We also had some problems with CircleCI, where the API-keys that was hidden and couldn't be accessed even when implemented in the Environment. 
 
