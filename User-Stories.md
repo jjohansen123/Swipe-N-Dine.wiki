@@ -2,8 +2,6 @@
 * When the app first launches I should see a button for logging in with Facebook.
 * The button takes me to a page that asks if I would like to let Swipe-N-Dine access my Facebook data.
 * The next time I open the app I should not be prompted to log in again.
-* My Facebook profile picture should appear in my profile within the app.
-* My Facebook name should appear in my profile within the app.
 
 ## User Story #2) As a user, I should be able to see a list of restaurants that I have swiped right on, so that I can pick one to visit.
 * There is a favorites button that takes me to the list.
