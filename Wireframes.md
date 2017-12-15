@@ -1,5 +1,7 @@
 Most of the wireframes have been edited or removed. Look at prototypes for new looks. 
 
+Groups Page was removed because of time constraints and also we could not get it to work properly. Google Maps API was not used as we could just link the user to the Business's Yelp Page which gave directions already.
+
 # Wireframes
 **Login**
 [Login](https://drive.google.com/file/d/0B6IRbAmt_BQ1YXV5MzVzSFVwNDA/view?usp=sharing)
