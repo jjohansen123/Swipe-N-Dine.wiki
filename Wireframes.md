@@ -1,3 +1,5 @@
+Most of the wireframes have been edited or removed. Look at prototypes for new looks. 
+
 # Wireframes
 **Login**
 [Login](https://drive.google.com/file/d/0B6IRbAmt_BQ1YXV5MzVzSFVwNDA/view?usp=sharing)
