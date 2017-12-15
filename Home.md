@@ -44,12 +44,13 @@ For login and contacts.
 * Circleci:<br>
 Used for continuous integration and testing.
   
-
 ![system_overview](http://i1067.photobucket.com/albums/u437/Cryce/System_Overview_zpsslhs4bnd.jpg)
 
 
 ## Dependencies and Risks: 
 We have not used the Yelp Fusion API nor have we used the Zomato API before. There might be trouble in using them for the first time. Our app also relies on Heroku so we have to make sure that there's no problems there.
+
+We did run into problems regarding Zomato API where the it would send blank images. So we decided to only use Yelp Fusion. We also had some problems with Circleci, where the API-keys that was hidden and couldn't be accessed even when implemented in the Environment. Heroku was not used. 
 
 ## Milestones
 
