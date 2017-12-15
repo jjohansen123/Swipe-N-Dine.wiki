@@ -5,9 +5,9 @@
 * My Facebook profile picture should appear in my profile within the app.
 * My Facebook name should appear in my profile within the app.
 
-## User Story #2) As a user, I should be able to see a list of restaurants that I have swiped left on, so that I can pick one to visit.
+## User Story #2) As a user, I should be able to see a list of restaurants that I have swiped right on, so that I can pick one to visit.
 * There is a favorites button that takes me to the list.
-* All the restaurants that I have swiped left on are in the list.
+* All the restaurants that I have swiped right on are in the list.
 * The list items include the name of the restaurant.
 * The list items should include the address of the restaurant.
 * The list items should include the picture that I swiped right on.
@@ -32,16 +32,16 @@
 * There should be a new list of restaurants that show up one by one that having similar dishes as the one I tapped.
 * I should be able to see the price range, name, distance, rating, and food type of the restaurant.
 
-## User Story #6) As a user, I should be able to swipe left on a restaurant, so that it gets added onto a list.
+## User Story #6) As a user, I should be able to swipe right on a restaurant, so that it gets added onto a list.
 * There should be a restaurant shown on the screen.
 * I can swipe left or right on the restaurant.
-* If I swipe left, the restaurant is added onto a list that contains favorite restaurants I have swiped left on for this session.
+* If I swipe right, the restaurant is added onto a list that contains favorite restaurants I have swiped right on for this session.
 * A new restaurant is shown to me if there are still similar restaurants nearby.
 
-## User Story #7) As a user, I should be able to swipe left on a restaurant, so that I can continue on to the next one.
+## User Story #7) As a user, I should be able to swipe left n a restaurant, so that I can continue on to the next one.
 * There should be a restaurant shown on the screen.
 * I can swipe left or right on the restaurant.
-* If I swipe right, the restaurant I am currently reviewing disappears.
+* If I swipe left, the restaurant I am currently reviewing disappears.
 * A new restaurant is shown to me if there are still similar restaurants nearby.
 
 ## User Story #8) As a user, I should be able to view a favorites of restaurants I’ve eaten at, so that I can keep track of where I have went already and also so I can go there again.
@@ -52,7 +52,7 @@
 * I should be able to choose that restaurant as the restaurant I want to go to.
 
 ## User Story #9) As a user, I should be able to get directions the restaurant I chose (=through yelp).
-* I should to able to select a restaurant from the list of restaurants I swiped left on.
+* I should to able to select a restaurant from the list of restaurants I swiped right on.
 * I should be able to click get directions after clicking a button that says “directions”.
 * Google Maps Direction API would produce the route for the user.
 
