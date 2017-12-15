@@ -2,7 +2,7 @@
 
 ![picture](https://upload.wikimedia.org/wikipedia/commons/2/2e/Fast_food_meal.jpg)
 
-## Team:  
+## Team Hungry Hungry Programmers:  
 **Joakim Johansen, Project Manager** 
 * Email: jjohansen@csumb.edu  
 * Github: https://github.com/jjohansen123  
