@@ -41,24 +41,24 @@ to Help us get restaurant and menu data.
 For handling OAuth with facebook and database.
 * Facebook API:<br>
 For login and contacts.
-* Circleci:<br>
+* CircleCI:<br>
 Used for continuous integration and testing.
   
 ![system_overview](http://i1067.photobucket.com/albums/u437/Cryce/System_Overview_zpsslhs4bnd.jpg)
 
 
 ## Dependencies and Risks: 
-We have not used the Yelp Fusion API nor have we used the Zomato API before. There might be trouble in using them for the first time. Our app also relies on Heroku so we have to make sure that there's no problems there.
+We have not used the Yelp Fusion API nor have we used the Zomato API before. There might be trouble in using them for the first time. 
 
-We did run into problems regarding Zomato API where the it would send blank images. So we decided to only use Yelp Fusion. We also had some problems with Circleci, where the API-keys that was hidden and couldn't be accessed even when implemented in the Environment. Heroku was not used. 
+We did run into problems regarding Zomato API with signing up. So we decided to only use Yelp Fusion. We also had some problems with CircleCI, where the API-keys that was hidden and couldn't be accessed even when implemented in the Environment. 
 
 ## Milestones
 
 ### Milestone 1:   
-We should be able to allow users to login to the app through Facebook and they should be able to receive initial images of food.
+We should be able to allow users to login to the app through Facebook and most of the UI should be completed.
 
 ### Milestone 2:   
-The user should be able to swipe left and right on restaurants at this point. The list of restaurant that shows after selecting an initial image should appear based on their distance and image choice. Left to save to favorites and right to next restaurant. The Google Maps Direction API can be used through Yelp's own app. 
+The user should be able to swipe left and right on restaurants at this point. The list of restaurant that shows after swiping left on the initial loading icon. Swipe right to save to favorites and left move to next restaurant. The Google Maps Direction API can be used through Yelp's own app. The user should also be able to add friends as well.
 
 ### Milestone 3:   
-The user and their friends should be able to get a list of restaurants based on all their choices. The user history should be completed and the user should be able to choose a previously visited restaurant from there.
+The user and their friends should be able to get a list of restaurants based on all their choices. The user's favorites page should be completed and the user should be able to choose a previously visited restaurant from there.
