@@ -65,7 +65,7 @@ We have not used the Yelp Fusion API nor have we used the Zomato API before. The
 We should be able to allow users to login to the app through Facebook and they should be able to receive initial images of food.
 
 ### Milestone 2:   
-The user should be able to swipe left and right on restaurants at this point. The list of restaurant that shows after selecting an initial image should appear based on their distance and image choice. The Google Maps Direction API should be done as well. The user should be able to filter their results and create a group of friends too.
+The user should be able to swipe left and right on restaurants at this point. The list of restaurant that shows after selecting an initial image should appear based on their distance and image choice. Left to save to favorites and right to next restaurant. The Google Maps Direction API can be used through Yelp's own app. 
 
 ### Milestone 3:   
 The user and their friends should be able to get a list of restaurants based on all their choices. The user history should be completed and the user should be able to choose a previously visited restaurant from there.
