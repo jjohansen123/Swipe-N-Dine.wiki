@@ -53,6 +53,8 @@ We have not used the Yelp Fusion API nor have we used the Zomato API before. The
 ## Problems 
 Zomato API - had to have user. 
 
+We also had some problems with unit testing, since we wrote the code before we tested. A lot of our code is built in big chunks instead of small functions and therefore harder to unit test.
+ 
 We did run into problems regarding Zomato API with signing up. So we decided to only use Yelp Fusion. We also had some problems with CircleCI, where the API-keys that was hidden and couldn't be accessed even when implemented in the Environment. 
 
 We were going to implement a group function where you could go together with your friends and find a restaurant based on what the group chose. Since we lost a group member and didn't get any messages before it was late, we didn't have the time to do it. 
