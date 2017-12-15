@@ -24,8 +24,6 @@
 * Github: 
 * Slack: @mojohnsen
 
-[CircleCi](https://circleci.com/gh/jjohansen123/Swipe-N-Dine)
-
 ## Deliverables: 
 We aim to build an Android application that assists users in finding a restaurant to eat at by providing an interface similar to tinder. The app will show the user pictures of food then supply matches based on the dishes that the user approved of. Essentially we hope to provide a tinder for that matches people with restaurants instead of other people.
 
@@ -45,7 +43,8 @@ For handling OAuth with facebook and database.
 * Facebook API:<br>
 For login and contacts.
 * CircleCI:<br>
-Used for continuous integration and testing.
+Used for continuous integration and testing. [CircleCi](https://circleci.com/gh/jjohansen123/Swipe-N-Dine)
+
   
 ![system_overview](http://i1067.photobucket.com/albums/u437/Cryce/System_Overview_zpsslhs4bnd.jpg)
 
