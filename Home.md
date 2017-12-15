@@ -18,7 +18,7 @@
 * Github: https://github.com/David-Jia  
 * Slack: @djia   
 
-**Morgan Johnsen, Software Architect**
+**Morgan Johnson, Software Architect**
 * Email: mojohnson@csumb.edu
 * Github: 
 * Slack: @mojohnsen
