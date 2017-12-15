@@ -37,20 +37,12 @@ For building the Android application.
 For use with the Android SDK to program the logic of the on the client.
 * Yelp Fusion:<br>
 to Help us get restaurant and menu data.
-* Zomato API:<br>
-Also helping us get restaurant and menu data.
 * Firebase Authorization:<br>
-For handling OAuth with facebook and google.
-* Google API:<br>
-For login and contacts.
+For handling OAuth with facebook and database.
 * Facebook API:<br>
 For login and contacts.
-* Heroku:<br>
-Used for hosting the backend of the app.
 * Circleci:<br>
 Used for continuous integration and testing.
-* MongoDB:<br>
-Database used to store data on the server side.
   
 
 ![system_overview](http://i1067.photobucket.com/albums/u437/Cryce/System_Overview_zpsslhs4bnd.jpg)
